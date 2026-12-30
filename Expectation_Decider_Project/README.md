@@ -554,7 +554,7 @@ This project is created for educational and academic purposes.
 
 <div align="center">
 
-### KRINAL Dholakiya
+### Krinal Dholakiya
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krinaldholakiya)
 
