@@ -12,6 +12,7 @@
 
 <br/>
 
+Explanation video link: https://drive.google.com/file/d/1J17KLFzC1WUlCjvunyCZ0wmyuLfvHmWO/view?usp=sharing
 > *"Behind every student result, there is a pattern waiting to be discovered through data."*
 
 </div>
